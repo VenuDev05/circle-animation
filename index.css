@@ -1,0 +1,223 @@
+.main{
+    margin-top: 100px;
+    height: 200px;
+    width: 200px;
+    position: relative;
+}
+.container{
+    animation: rotate 5s linear infinite;
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+.round{
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    background-color: red;
+    clip-path: circle(50%);
+}
+.box1{
+    animation: b1 5s linear infinite;
+    top: o;
+    left: 105px;
+}
+.box2{
+    animation: b2 5s linear infinite;
+    top: 50px;
+    left: 200px;
+}
+.box3{
+    animation: b3 5s linear infinite;
+    top: 150px;
+    left: 200px;
+}
+.box4{
+    animation: b4 5s linear infinite;
+    top: 210px;
+    left: 105px;
+}
+.box5{
+    animation: b5 5s linear infinite;
+    top: 150px;
+    left: 10px;
+}
+.box6{
+    animation: b6 5s linear infinite;
+    top: 50px;
+    left: 10px;
+}
+
+@keyframes rotate {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+body{
+    display: flex;
+    justify-content: center;
+}
+@keyframes b1 {
+    0%{
+        transform: rotate(0deg);
+        background-color: aqua;
+    }
+    20%{
+        transform: rotate(72deg);
+        background-color: antiquewhite;
+    }
+    40%{
+        transform: rotate(144deg);
+        background-color: blue;
+    }
+    60%{
+        transform: rotate(216deg);
+        background-color: yellow;
+    }
+    80%{
+        transform: rotate(288deg);
+        background-color: tomato;
+    }
+    100%{
+        transform: rotate(360deg);
+        background-color:teal;
+    }
+}
+
+@keyframes b2 {
+    0%{
+        transform: rotate(0deg);
+        background-color: antiquewhite;
+    }
+    20%{
+        transform: rotate(72deg);
+        background-color: blue;
+    }
+    40%{
+        transform: rotate(144deg);
+        background-color: yellow;
+    }
+    60%{
+        transform: rotate(216deg);
+        background-color: tomato;
+    }
+    80%{
+        transform: rotate(288deg);
+        background-color: teal;
+    }
+    100%{
+        transform: rotate(360deg);
+        background-color:aqua;
+    }
+}
+
+@keyframes b3 {
+    0%{
+        transform: rotate(0deg);
+        background-color: blue;
+    }
+    20%{
+        transform: rotate(72deg);
+        background-color: yellow;
+    }
+    40%{
+        transform: rotate(144deg);
+        background-color: tomato;
+    }
+    60%{
+        transform: rotate(216deg);
+        background-color: teal;
+    }
+    80%{
+        transform: rotate(288deg);
+        background-color: aqua;
+    }
+    100%{
+        transform: rotate(360deg);
+        background-color:antiquewhite;
+    }
+}
+
+@keyframes b4 {
+    0%{
+        transform: rotate(0deg);
+        background-color: yellow;
+    }
+    20%{
+        transform: rotate(72deg);
+        background-color: tomato;
+    }
+    40%{
+        transform: rotate(144deg);
+        background-color: teal;
+    }
+    60%{
+        transform: rotate(216deg);
+        background-color: aqua;
+    }
+    80%{
+        transform: rotate(288deg);
+        background-color:antiquewhite;
+    }
+    100%{
+        transform: rotate(360deg);
+        background-color:blue;
+    }
+}
+
+@keyframes b5 {
+    0%{
+        transform: rotate(0deg);
+        background-color: tomato;
+    }
+    20%{
+        transform: rotate(72deg);
+        background-color: teal;
+    }
+    40%{
+        transform: rotate(144deg);
+        background-color: aqua;
+    }
+    60%{
+        transform: rotate(216deg);
+        background-color:antiquewhite;
+    }
+    80%{
+        transform: rotate(288deg);
+        background-color: blue;
+    }
+    100%{
+        transform: rotate(360deg);
+        background-color:yellow;
+    }
+}
+
+@keyframes b6 {
+    0%{
+        transform: rotate(0deg);
+        background-color: teal;
+    }
+    20%{
+        transform: rotate(72deg);
+        background-color: aqua;
+    }
+    40%{
+        transform: rotate(144deg);
+        background-color: antiquewhite;
+    }
+    60%{
+        transform: rotate(216deg);
+        background-color: blue;
+    }
+    80%{
+        transform: rotate(288deg);
+        background-color: yellow;
+    }
+    100%{
+        transform: rotate(360deg);
+        background-color:tomato;
+    }
+}
